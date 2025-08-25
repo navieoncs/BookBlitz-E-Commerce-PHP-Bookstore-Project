@@ -1,0 +1,28 @@
+# BookBlitz Error Prevention
+ErrorDocument 404 /wad/error-pages/404.php
+ErrorDocument 500 /wad/error-pages/500.php
+ErrorDocument 403 /wad/error-pages/403.php
+
+# PHP Error Display (disable in production)
+php_flag display_errors Off
+php_flag log_errors On
+php_value error_log logs/php_errors.log
+
+# Security Headers
+Header always set X-Content-Type-Options nosniff
+Header always set X-Frame-Options DENY
+Header always set X-XSS-Protection "1; mode=block"
+
+# Prevent access to sensitive files
+<Files ~ "\.(env|log|ini)$">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Redirect old HTML files to PHP versions
+RedirectMatch 301 ^/wad/(.+)\.html$ /wad/$1.php
+
+# Enable compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript
+</IfModule>

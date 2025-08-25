@@ -1,0 +1,36 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.idea/
+.vscode/
+*.sublime-workspace
+
+# PHP specific
+/vendor/
+composer.phar
+composer.lock
+
+# Environment files
+.env
+.env.backup
+
+# Log files
+error_log
+php_errors.log
+*.log
+
+# Session files
+/sessions/
+
+# Cache files
+*.cache
+
+# User uploaded content (if applicable)
+# Uncomment if you want to exclude uploads
+# /uploads/
+
+# Database dumps
+# Uncomment if you want to exclude database dumps
+# *.sql

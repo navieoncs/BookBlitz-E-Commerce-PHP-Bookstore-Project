@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting...</title>
+    <meta http-equiv="refresh" content="0; url=about.php">
+</head>
+<body>
+    <p>This page has moved. Redirecting to <a href="about.php">about.php</a>...</p>
+    <script>window.location.href = 'about.php';</script>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">Book<span>Blitz</span></div>
+            <nav>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="store.html">Books</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html" class="user-icon">👤</a></li>
+                    <li><a href="cart.html" class="cart-icon">🛒 <span class="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="about">
+        <div class="container">
+            <h1>About BookBliz Books</h1>
+            <div class="about-content">
+                <img src="aboutus.jpg" alt="About Us">
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>Welcome to BookBliz, your one-stop online bookstore! We are passionate about books and believe in the power of storytelling to inspire, educate, and entertain. Our mission is to connect readers with their next favorite book while providing a seamless and enjoyable shopping experience.</p>
+                    <p>Founded in 2010, BookBliz has grown from a small passion project to a thriving online community of book lovers. We offer a wide range of genres, from fiction and non-fiction to classics and bestsellers, ensuring there's something for everyone.</p>
+                </div>
+            </div>
+
+            
+            <div class="team">
+                <h2>Meet Our Team</h2>
+                <div class="team-members">
+                    <div class="team-member">
+                        <img src="au1.jpg" alt="Team Member">
+                        <h3>U.S.N. Ninduwara</h3>
+                        <p>Founder & CEO</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="au2.jpg" alt="Team Member">
+                        <h3>D.U. Galahitiyawa</h3>
+                        <p>Head of Operations</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="au3.jpg" alt="Team Member">
+                        <h3>W.D.M.S. Abeywardena</h3>
+                        <p>Marketing Manager</p>
+                    </div>
+                </div>
+            </div>
+
+      
+            <div class="mission">
+                <h2>Our Mission</h2>
+                <p>At BookBliz, our mission is to make reading accessible and enjoyable for everyone. We strive to create a community of book lovers who can discover, share, and celebrate their favorite stories.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>BookBlitz</h3>
+                    <p>Your ultimate destination for books of all genres. We've been serving book lovers since 2010.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="store.html">Books</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#">Fiction</a></li>
+                        <li><a href="#">Non-fiction</a></li>
+                        <li><a href="#">Science Fiction</a></li>
+                        <li><a href="#">Mystery</a></li>
+                        <li><a href="#">Self-Help</a></li>
+                    </ul>
+                </div>
+            <div class="copyright">
+                <p>&copy; 2025 BookBlitz. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            document.getElementById('nav-menu').classList.toggle('show');
+        });
+    </script>
+</body>
+</html>
+
+<style>
+
+    :root {
+        --primary-color: #1a4d2e;
+        --secondary-color: #ff9f29;
+        --text-color: #333333;
+        --light-bg: #f5f5f5;
+        --white: #ffffff;
+        --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: var(--text-color);
+        line-height: 1.6;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .btn {
+        display: inline-block;
+        background-color: var(--secondary-color);
+        color: var(--white);
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+        background-color: #e88c13;
+        transform: translateY(-2px);
+    }
+
+  
+    header {
+        background-color: var(--white);
+        box-shadow: var(--shadow);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 0;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: var(--primary-color);
+    }
+
+    .logo span {
+        color: var(--secondary-color);
+    }
+
+    nav ul {
+        display: flex;
+    }
+
+    nav li {
+        margin-left: 20px;
+    }
+
+    nav a {
+        font-weight: 500;
+        position: relative;
+        padding-bottom: 5px;
+    }
+
+    nav a:after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 0;
+        left: 0;
+        background-color: var(--secondary-color);
+        transition: width 0.3s ease;
+    }
+
+    nav a:hover:after {
+        width: 100%;
+    }
+
+    .cart-icon {
+        position: relative;
+    }
+
+    .cart-count {
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        background-color: var(--secondary-color);
+        color: var(--white);
+        border-radius: 50%;
+        width: 20px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.8rem;
+    }
+
+    .menu-toggle {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 21px;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        height: 3px;
+        width: 100%;
+        background-color: var(--primary-color);
+        border-radius: 10px;
+    }
+
+ 
+    .about {
+        padding: 60px 0;
+    }
+
+    .about h1 {
+        font-size: 2.5rem;
+        color: var(--primary-color);
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .about-content {
+        display: flex;
+        gap: 40px;
+        align-items: center;
+        margin-bottom: 60px;
+    }
+
+    .about-content img {
+        width: 50%;
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+    }
+
+    .about-text {
+        width: 50%;
+    }
+
+    .about-text h2 {
+        font-size: 2rem;
+        color: var(--primary-color);
+        margin-bottom: 20px;
+    }
+
+    .about-text p {
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .team {
+        margin-bottom: 60px;
+    }
+
+    .team h2 {
+        font-size: 2rem;
+        color: var(--primary-color);
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .team-members {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .team-member {
+        background-color: var(--white);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+        padding: 20px;
+        text-align: center;
+        flex: 1;
+        transition: transform 0.3s ease;
+    }
+
+    .team-member:hover {
+        transform: translateY(-10px);
+    }
+
+    .team-member img {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        margin-bottom: 15px;
+    }
+
+    .team-member h3 {
+        font-size: 1.2rem;
+        color: var(--primary-color);
+        margin-bottom: 10px;
+    }
+
+    .team-member p {
+        font-size: 0.9rem;
+        color: #777;
+    }
+
+    .mission {
+        background-color: var(--light-bg);
+        padding: 60px 0;
+    }
+
+    .mission h2 {
+        font-size: 2rem;
+        color: var(--primary-color);
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .mission p {
+        font-size: 1rem;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    footer {
+        background-color: #333;
+        color: var(--white);
+        padding: 60px 0 30px;
+    }
+    
+    .footer-container {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 30px;
+    }
+    
+    .footer-column {
+        flex: 1;
+        padding: 0 15px;
+    }
+    
+    .footer-column h3 {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+        color: var(--secondary-color);
+    }
+    
+    .footer-column ul li {
+        margin-bottom: 10px;
+    }
+    
+    .footer-column a:hover {
+        color: var(--secondary-color);
+    }
+    
+    .social-links {
+        display: flex;
+        gap: 15px;
+    }
+    
+    .social-link {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        background-color: #444;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+    }
+    
+    .social-link:hover {
+        background-color: var(--secondary-color);
+        transform: translateY(-5px);
+    }
+    
+    .copyright {
+        text-align: center;
+        padding-top: 30px;
+        border-top: 1px solid #444;
+    }
+    
+    
+    @media (max-width: 768px) {
+        .about-content {
+            flex-direction: column;
+        }
+
+        .about-content img,
+        .about-text {
+            width: 100%;
+        }
+
+        .team-members {
+            flex-direction: column;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .about h1 {
+            font-size: 2rem;
+        }
+
+        .about-text h2,
+        .team h2,
+        .mission h2 {
+            font-size: 1.8rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .menu-toggle {
+            display: flex;
+        }
+        
+        nav ul {
+            display: none;
+            flex-direction: column;
+            position: absolute;
+            top: 70px;
+            left: 0;
+            width: 100%;
+            background-color: var(--white);
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px 0;
+        }
+        
+        nav ul.show {
+            display: flex;
+        }
+        
+        nav li {
+            margin: 0;
+            padding: 10px 20px;
+        }
+        
+        nav a:after {
+            display: none;
+        }
+        
+        .footer-container {
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .hero h1 {
+            font-size: 2.2rem;
+        }
+        
+        form {
+            flex-direction: column;
+        }
+        
+        input[type="email"] {
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        
+        form .btn {
+            border-radius: 5px;
+            width: 100%;
+        }
+    }
+
+    
+</style>
